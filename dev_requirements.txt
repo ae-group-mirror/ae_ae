@@ -1,7 +1,6 @@
 # not outsourced to not overwrite/wipe the registered portions of this namespace root
 aedev_tpl_project
 aedev_tpl_namespace_root
-ae
 # ae portions got registered by this namespace root/doc/maintenance project (39 on 02-01-2022)
 ae_base
 ae_deep

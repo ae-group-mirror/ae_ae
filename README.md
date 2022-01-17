@@ -1,4 +1,4 @@
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.8 -->
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.9 -->
 # __ae__ namespace-root project
 
 ae namespace-root: common helper classes and functions for Python packages, apps and services.
@@ -6,12 +6,13 @@ ae namespace-root: common helper classes and functions for Python packages, apps
 
 ## ae namespace root package use-cases
 
-this project is maintaining all the portions (modules and sub-packages) of the ae namespace to:
+this project is maintaining the portions (modules and sub-packages) of the ae namespace to:
 
+* bulk refactor multiple portions of this namespace simultaneously using the [grm children actions](
+https://aedev.readthedocs.io/en/latest/man/git_repo_manager.html "git_repo_manager manual")
 * update and deploy common outsourced files, optionally generated from templates
 * merge docstrings of all portions into a single combined and cross-linked documentation
 * publish documentation via Sphinx onto [ReadTheDocs](https://ae.readthedocs.io "ae on RTD")
-* refactor multiple or all portions of this namespace simultaneously using the grm portions actions
 
 this namespace-root package is only needed for development tasks, so never add it to the installation requirements
 file (requirements.txt) of a project.
@@ -23,7 +24,7 @@ development requirements file (dev_requirements.txt) of a portion project of thi
 
 ## installation
 
-to use this root package first clone it to your local machine and then install it as editable package with `pip`:
+to use this root package first clone it to your local machine and then install it as editable package with `pip`::
 
    cd projects-parent-folder
    git clone https://gitlab.com/ae-group
@@ -32,7 +33,7 @@ to use this root package first clone it to your local machine and then install i
 
 ## namespace portions
 
-the following portions are currently included in this namespace:
+the following 3668 portions are currently included in this namespace:
 
 * [ae_base](https://pypi.org/project/ae_base "ae namespace portion ae_base")
 * [ae_deep](https://pypi.org/project/ae_deep "ae namespace portion ae_deep")
@@ -73,4 +74,3 @@ the following portions are currently included in this namespace:
 * [ae_kivy_iterable_displayer](https://pypi.org/project/ae_kivy_iterable_displayer "ae namespace portion ae_kivy_iterable_displayer")
 * [ae_kivy_sideloading](https://pypi.org/project/ae_kivy_sideloading "ae namespace portion ae_kivy_sideloading")
 * [ae_enaml_app](https://pypi.org/project/ae_enaml_app "ae namespace portion ae_enaml_app")
-
