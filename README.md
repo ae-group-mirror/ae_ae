@@ -1,4 +1,4 @@
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.10 -->
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.11 -->
 # __ae__ namespace-root project
 
 ae namespace-root: common helper classes and functions for Python packages, apps and services.
@@ -33,11 +33,13 @@ to use this root package first clone it to your local machine and then install i
 
 ## namespace portions
 
-the following 3668 portions are currently included in this namespace:
+the following 3852 portions are currently included in this namespace:
 
 * [ae_base](https://pypi.org/project/ae_base "ae namespace portion ae_base")
 * [ae_deep](https://pypi.org/project/ae_deep "ae namespace portion ae_deep")
+* [ae_django_utils](https://pypi.org/project/ae_django_utils "ae namespace portion ae_django_utils")
 * [ae_droid](https://pypi.org/project/ae_droid "ae namespace portion ae_droid")
+* [ae_notify](https://pypi.org/project/ae_notify "ae namespace portion ae_notify")
 * [ae_valid](https://pypi.org/project/ae_valid "ae namespace portion ae_valid")
 * [ae_files](https://pypi.org/project/ae_files "ae namespace portion ae_files")
 * [ae_paths](https://pypi.org/project/ae_paths "ae namespace portion ae_paths")

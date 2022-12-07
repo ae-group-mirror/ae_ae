@@ -1,6 +1,6 @@
 
 ..
-    THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.10 
+    THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.11
 
 namespace portions documentation
 ################################
@@ -69,7 +69,7 @@ follow the steps underneath to register and add a new portion into the `ae` name
    templates) and to get a pre-configured git repository (with the remote already set and the initial files unstaged, to
    be extended, staged and finally committed).
 4. run ``cd ae_<portion-name>`` to change the current to the working tree root of the new portion project.
-5. run `pyenv local \<venv_name\> <https://pypi.org/project/pyenv/>`__ (or any other similar tool) to create/prepare a
+5. run `pyenv local venv_name <https://pypi.org/project/pyenv/>`__ (or any other similar tool) to create/prepare a
    local virtual environment.
 6. fans of TDD are then coding unit tests in the prepared test module `test_ae_<portion-name>.py`,
    situated within the `tests` sub-folder of your new code project folder.
@@ -100,7 +100,9 @@ the following list contains all registered portions of the ae namespace.
 
     ae.base
     ae.deep
+    ae.django_utils
     ae.droid
+    ae.notify
     ae.valid
     ae.files
     ae.paths
