@@ -1,10 +1,12 @@
 # not outsourced to not overwrite/wipe the registered portions of this namespace root
 aedev_tpl_project
 aedev_tpl_namespace_root
-# ae portions got registered by this namespace root/doc/maintenance project (39 on 02-01-2022)
+# ae portions got registered by this namespace root/doc/maintenance project (42 on 07-12-2022)
 ae_base
 ae_deep
+ae_django_utils
 ae_droid
+ae_notify
 ae_valid
 ae_files
 ae_paths
