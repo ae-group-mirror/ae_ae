@@ -13,9 +13,7 @@ before_script:
 
 integrity:
   script:
-    - grm -v -D 2 check-integrity || true
-    - ls -A .
-    - ls -A .pytest_cache/
+    - grm -v -D 2 check-integrity
   artifacts:
     paths:
       - mypy_report/
