@@ -1,4 +1,4 @@
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.11 -->
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.12 -->
 # __ae__ namespace-root project
 
 ae namespace-root: common helper classes and functions for Python packages, apps and services.
@@ -6,34 +6,43 @@ ae namespace-root: common helper classes and functions for Python packages, apps
 
 ## ae namespace root package use-cases
 
-this project is maintaining the portions (modules and sub-packages) of the ae namespace to:
+this package is the root project of the ae namespace and their portions (the modules
+and sub-packages of the namespace ae). it provides helpers and templates in order to
+bundle and ease the maintenance, for example to:
 
-* bulk refactor multiple portions of this namespace simultaneously using the [grm children actions](
+* update and deploy common outsourced files, optionally generated from templates.
+* merge docstrings of all portions into a single combined and cross-linked documentation.
+* compile and publish documentation via Sphinx onto [ReadTheDocs](https://ae.readthedocs.io "ae on RTD").
+* bulk refactor multiple portions of this namespace simultaneously using the
+  [git repository manager tool (__grm__)](https://gitlab.com/aedev-group/aedev_git_repo_manager).
+
+to enable the update and deployment of outsourced files generated from the templates provided by
+this root package, add this root package to the development requirements file (dev_requirements.txt)
+of each portion project of this namespace. in this entry you can optionally specify the version of
+this project.
+
+and because this namespace-root package is only needed for development tasks, it will never need to
+be added to the installation requirements file (requirements.txt) of a project.
+
+please check the [git repository manager manual](
 https://aedev.readthedocs.io/en/latest/man/git_repo_manager.html "git_repo_manager manual")
-* update and deploy common outsourced files, optionally generated from templates
-* merge docstrings of all portions into a single combined and cross-linked documentation
-* publish documentation via Sphinx onto [ReadTheDocs](https://ae.readthedocs.io "ae on RTD")
-
-this namespace-root package is only needed for development tasks, so never add it to the installation requirements
-file (requirements.txt) of a project.
-
-to ensure the update and deployment of outsourced files generated from the templates provided by this root package via
-the [git repository manager tool](https://github.com/aedev-group/aedev_git_repo_manager), add this root package to the
-development requirements file (dev_requirements.txt) of a portion project of this namespace.
+for more detailed information on the provided actions of the __grm__ tool.
 
 
 ## installation
 
-to use this root package first clone it to your local machine and then install it as editable package with `pip`::
+no installation is needed to use this project for your portion projects, because the __grm__ tool is
+automatically fetching this and the other template projects from https://gitlab.com/ae-group (and
+in the specified version).
 
-   cd projects-parent-folder
-   git clone https://gitlab.com/ae-group
-   pip install -e ae_ae
+an installation is only needed if you want to adapt this namespace-root project for your needs or if you want
+to contribute to this root package. in this case please follow the instructions given in the
+:ref:`contributing` document.
 
 
 ## namespace portions
 
-the following 3852 portions are currently included in this namespace:
+the following 41 portions are currently included in this namespace:
 
 * [ae_base](https://pypi.org/project/ae_base "ae namespace portion ae_base")
 * [ae_deep](https://pypi.org/project/ae_deep "ae namespace portion ae_deep")
