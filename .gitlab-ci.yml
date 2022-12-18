@@ -13,7 +13,7 @@ before_script:
 
 integrity:
   script:
-    - grm -v check-integrity
+    - grm -v -D 2 check-integrity
   artifacts:
     paths:
       - mypy_report/
