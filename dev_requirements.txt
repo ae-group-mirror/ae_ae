@@ -12,7 +12,7 @@ ae_files
 ae_paths
 ae_core
 ae_lockname
-ae_inspector
+ae_dynamicod
 ae_i18n
 ae_parse_date
 ae_literal
@@ -34,12 +34,11 @@ ae_lisz_app_data
 ae_kivy_glsl
 ae_kivy_auto_width
 ae_kivy_dyn_chi
-ae_kivy_relief_canvas
-ae_kivy_help
-ae_kivy_app
-ae_kivy_user_prefs
 ae_kivy_file_chooser
 ae_kivy_qr_displayer
+ae_kivy_relief_canvas
+ae_kivy_user_prefs
+ae_kivy
 ae_kivy_iterable_displayer
 ae_kivy_sideloading
 ae_enaml_app
