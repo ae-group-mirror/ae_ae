@@ -1,4 +1,4 @@
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.12 -->
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.13 -->
 # __ae__ namespace-root project
 
 ae namespace-root: common helper classes and functions for Python packages, apps and services.
@@ -42,7 +42,7 @@ to contribute to this root package. in this case please follow the instructions 
 
 ## namespace portions
 
-the following 41 portions are currently included in this namespace:
+the following 40 portions are currently included in this namespace:
 
 * [ae_base](https://pypi.org/project/ae_base "ae namespace portion ae_base")
 * [ae_deep](https://pypi.org/project/ae_deep "ae namespace portion ae_deep")
@@ -54,7 +54,7 @@ the following 41 portions are currently included in this namespace:
 * [ae_paths](https://pypi.org/project/ae_paths "ae namespace portion ae_paths")
 * [ae_core](https://pypi.org/project/ae_core "ae namespace portion ae_core")
 * [ae_lockname](https://pypi.org/project/ae_lockname "ae namespace portion ae_lockname")
-* [ae_inspector](https://pypi.org/project/ae_inspector "ae namespace portion ae_inspector")
+* [ae_dynamicod](https://pypi.org/project/ae_dynamicod "ae namespace portion ae_dynamicod")
 * [ae_i18n](https://pypi.org/project/ae_i18n "ae namespace portion ae_i18n")
 * [ae_parse_date](https://pypi.org/project/ae_parse_date "ae namespace portion ae_parse_date")
 * [ae_literal](https://pypi.org/project/ae_literal "ae namespace portion ae_literal")
@@ -76,12 +76,11 @@ the following 41 portions are currently included in this namespace:
 * [ae_kivy_glsl](https://pypi.org/project/ae_kivy_glsl "ae namespace portion ae_kivy_glsl")
 * [ae_kivy_auto_width](https://pypi.org/project/ae_kivy_auto_width "ae namespace portion ae_kivy_auto_width")
 * [ae_kivy_dyn_chi](https://pypi.org/project/ae_kivy_dyn_chi "ae namespace portion ae_kivy_dyn_chi")
-* [ae_kivy_relief_canvas](https://pypi.org/project/ae_kivy_relief_canvas "ae namespace portion ae_kivy_relief_canvas")
-* [ae_kivy_help](https://pypi.org/project/ae_kivy_help "ae namespace portion ae_kivy_help")
-* [ae_kivy_app](https://pypi.org/project/ae_kivy_app "ae namespace portion ae_kivy_app")
-* [ae_kivy_user_prefs](https://pypi.org/project/ae_kivy_user_prefs "ae namespace portion ae_kivy_user_prefs")
 * [ae_kivy_file_chooser](https://pypi.org/project/ae_kivy_file_chooser "ae namespace portion ae_kivy_file_chooser")
 * [ae_kivy_qr_displayer](https://pypi.org/project/ae_kivy_qr_displayer "ae namespace portion ae_kivy_qr_displayer")
+* [ae_kivy_relief_canvas](https://pypi.org/project/ae_kivy_relief_canvas "ae namespace portion ae_kivy_relief_canvas")
+* [ae_kivy_user_prefs](https://pypi.org/project/ae_kivy_user_prefs "ae namespace portion ae_kivy_user_prefs")
+* [ae_kivy](https://pypi.org/project/ae_kivy "ae namespace portion ae_kivy")
 * [ae_kivy_iterable_displayer](https://pypi.org/project/ae_kivy_iterable_displayer "ae namespace portion ae_kivy_iterable_displayer")
 * [ae_kivy_sideloading](https://pypi.org/project/ae_kivy_sideloading "ae namespace portion ae_kivy_sideloading")
 * [ae_enaml_app](https://pypi.org/project/ae_enaml_app "ae namespace portion ae_enaml_app")

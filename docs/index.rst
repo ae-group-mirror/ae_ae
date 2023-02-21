@@ -1,6 +1,6 @@
 
 ..
-    THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.12
+    THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.13
 
 namespace portions documentation
 ################################
@@ -112,7 +112,7 @@ portion.
     ae.paths
     ae.core
     ae.lockname
-    ae.inspector
+    ae.dynamicod
     ae.i18n
     ae.parse_date
     ae.literal
@@ -134,12 +134,16 @@ portion.
     ae.kivy_glsl
     ae.kivy_auto_width
     ae.kivy_dyn_chi
-    ae.kivy_relief_canvas
-    ae.kivy_help
-    ae.kivy_app
-    ae.kivy_user_prefs
     ae.kivy_file_chooser
     ae.kivy_qr_displayer
+    ae.kivy_relief_canvas
+    ae.kivy_user_prefs
+    ae.kivy
+    ae.kivy.i18n
+    ae.kivy.widgets
+    ae.kivy.apps
+    ae.kivy.behaviors
+    ae.kivy.tours
     ae.kivy_iterable_displayer
     ae.kivy_sideloading
     ae.enaml_app
