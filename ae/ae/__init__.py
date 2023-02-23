@@ -1,3 +1,3 @@
-""" common helper classes and functions for Python packages, apps and services. """
+""" bundling and maintaining templates and documentation of the portions of this namespace. """
 
-__version__ = '0.3.91'
+__version__ = '0.3.92'

@@ -1,7 +1,7 @@
 # not outsourced to not overwrite/wipe the registered portions of this namespace root
 aedev_tpl_project
 aedev_tpl_namespace_root
-# ae portions got registered by this namespace root/doc/maintenance project (42 on 07-12-2022)
+# ae portions got registered within this namespace (41, inclusive namespace root, on 21-Feb-2023)
 ae_base
 ae_deep
 ae_django_utils
@@ -30,16 +30,16 @@ ae_transfer_service
 ae_sideloading_server
 ae_gui_app
 ae_gui_help
-ae_lisz_app_data
 ae_kivy_glsl
-ae_kivy_auto_width
 ae_kivy_dyn_chi
-ae_kivy_file_chooser
-ae_kivy_qr_displayer
 ae_kivy_relief_canvas
-ae_kivy_user_prefs
 ae_kivy
+ae_kivy_auto_width
+ae_kivy_file_chooser
 ae_kivy_iterable_displayer
+ae_kivy_qr_displayer
 ae_kivy_sideloading
+ae_kivy_user_prefs
+ae_lisz_app_data
 ae_enaml_app
 ae_ae
