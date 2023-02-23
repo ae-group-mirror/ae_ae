@@ -130,22 +130,22 @@ portion.
     ae.sideloading_server
     ae.gui_app
     ae.gui_help
-    ae.lisz_app_data
     ae.kivy_glsl
-    ae.kivy_auto_width
     ae.kivy_dyn_chi
-    ae.kivy_file_chooser
-    ae.kivy_qr_displayer
     ae.kivy_relief_canvas
-    ae.kivy_user_prefs
     ae.kivy
     ae.kivy.i18n
     ae.kivy.widgets
     ae.kivy.apps
     ae.kivy.behaviors
     ae.kivy.tours
+    ae.kivy_auto_width
+    ae.kivy_file_chooser
     ae.kivy_iterable_displayer
+    ae.kivy_qr_displayer
     ae.kivy_sideloading
+    ae.kivy_user_prefs
+    ae.lisz_app_data
     ae.enaml_app
     ae.enaml_app.functions
 
