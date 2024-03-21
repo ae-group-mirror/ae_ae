@@ -1,7 +1,7 @@
 <!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.14 -->
 # __ae__ namespace-root project
 
-ae_ae namespace-root 0.3.93
+ae_ae namespace-root 0.3.94
 
 
 ## ae namespace root package use-cases
