@@ -10,6 +10,9 @@ ae_notify
 ae_valid
 ae_files
 ae_paths
+ae_cloud_storage
+ae_oaio_model
+ae_oaio_client
 ae_core
 ae_lockname
 ae_dynamicod

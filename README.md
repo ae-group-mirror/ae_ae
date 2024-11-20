@@ -1,7 +1,7 @@
 <!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.14 -->
 # __ae__ namespace-root project
 
-ae_ae namespace-root 0.3.94
+ae_ae namespace-root 0.3.95
 
 
 ## ae namespace root package use-cases
@@ -42,7 +42,7 @@ to contribute to this root package. in this case please follow the instructions 
 
 ## namespace portions
 
-the following 40 portions are currently included in this namespace:
+the following 43 portions are currently included in this namespace:
 
 * [ae_base](https://pypi.org/project/ae_base "ae namespace portion ae_base")
 * [ae_deep](https://pypi.org/project/ae_deep "ae namespace portion ae_deep")
@@ -52,6 +52,9 @@ the following 40 portions are currently included in this namespace:
 * [ae_valid](https://pypi.org/project/ae_valid "ae namespace portion ae_valid")
 * [ae_files](https://pypi.org/project/ae_files "ae namespace portion ae_files")
 * [ae_paths](https://pypi.org/project/ae_paths "ae namespace portion ae_paths")
+* [ae_cloud_storage](https://pypi.org/project/ae_cloud_storage "ae namespace portion ae_cloud_storage")
+* [ae_oaio_model](https://pypi.org/project/ae_oaio_model "ae namespace portion ae_oaio_model")
+* [ae_oaio_client](https://pypi.org/project/ae_oaio_client "ae namespace portion ae_oaio_client")
 * [ae_core](https://pypi.org/project/ae_core "ae namespace portion ae_core")
 * [ae_lockname](https://pypi.org/project/ae_lockname "ae namespace portion ae_lockname")
 * [ae_dynamicod](https://pypi.org/project/ae_dynamicod "ae namespace portion ae_dynamicod")

@@ -110,6 +110,9 @@ portion.
     ae.valid
     ae.files
     ae.paths
+    ae.cloud_storage
+    ae.oaio_model
+    ae.oaio_client
     ae.core
     ae.lockname
     ae.dynamicod
