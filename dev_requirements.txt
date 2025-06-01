@@ -1,11 +1,10 @@
 # not outsourced to not overwrite/wipe the registered portions of this namespace root
 aedev_tpl_project
 aedev_tpl_namespace_root
-# ae portions got registered within this namespace (41, inclusive namespace root, on 21-Feb-2023)
+# ae portions got registered within this namespace (43, inclusive namespace root, on 1-June-2025)
 ae_base
 ae_deep
 ae_django_utils
-ae_droid
 ae_notify
 ae_valid
 ae_files
@@ -14,14 +13,14 @@ ae_cloud_storage
 ae_oaio_model
 ae_oaio_client
 ae_core
-ae_lockname
 ae_dynamicod
 ae_i18n
 ae_parse_date
 ae_literal
-ae_progress
 ae_updater
 ae_console
+ae_lockname
+ae_progress
 ae_sys_core
 ae_sys_data
 ae_sys_core_sh
@@ -31,8 +30,7 @@ ae_db_ora
 ae_db_pg
 ae_transfer_service
 ae_sideloading_server
-ae_gui_app
-ae_gui_help
+ae_gui
 ae_kivy_glsl
 ae_kivy_dyn_chi
 ae_kivy_relief_canvas
