@@ -105,7 +105,6 @@ portion.
     ae.base
     ae.deep
     ae.django_utils
-    ae.droid
     ae.notify
     ae.valid
     ae.files
@@ -114,14 +113,14 @@ portion.
     ae.oaio_model
     ae.oaio_client
     ae.core
-    ae.lockname
     ae.dynamicod
     ae.i18n
     ae.parse_date
     ae.literal
-    ae.progress
     ae.updater
     ae.console
+    ae.lockname
+    ae.progress
     ae.sys_core
     ae.sys_data
     ae.sys_core_sh
@@ -131,8 +130,10 @@ portion.
     ae.db_pg
     ae.transfer_service
     ae.sideloading_server
-    ae.gui_app
-    ae.gui_help
+    ae.gui
+    ae.gui.utils
+    ae.gui.app
+    ae.gui.tours
     ae.kivy_glsl
     ae.kivy_dyn_chi
     ae.kivy_relief_canvas
