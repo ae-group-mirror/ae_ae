@@ -1,7 +1,7 @@
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.14 -->
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.19 -->
 # __ae__ namespace-root project
 
-ae_ae namespace-root 0.3.96
+ae namespace-root: bundling and maintaining templates and documentation of the portions of this namespace.
 
 
 ## ae namespace root package use-cases
@@ -42,7 +42,7 @@ to contribute to this root package. in this case please follow the instructions 
 
 ## namespace portions
 
-the following 41 portions are currently included in this namespace:
+the following 42 portions are currently included in this namespace:
 
 * [ae_base](https://pypi.org/project/ae_base "ae namespace portion ae_base")
 * [ae_deep](https://pypi.org/project/ae_deep "ae namespace portion ae_deep")
@@ -61,6 +61,7 @@ the following 41 portions are currently included in this namespace:
 * [ae_literal](https://pypi.org/project/ae_literal "ae namespace portion ae_literal")
 * [ae_updater](https://pypi.org/project/ae_updater "ae namespace portion ae_updater")
 * [ae_console](https://pypi.org/project/ae_console "ae namespace portion ae_console")
+* [ae_shell](https://pypi.org/project/ae_shell "ae namespace portion ae_shell")
 * [ae_lockname](https://pypi.org/project/ae_lockname "ae namespace portion ae_lockname")
 * [ae_progress](https://pypi.org/project/ae_progress "ae namespace portion ae_progress")
 * [ae_sys_core](https://pypi.org/project/ae_sys_core "ae namespace portion ae_sys_core")

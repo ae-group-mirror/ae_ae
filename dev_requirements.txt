@@ -1,6 +1,6 @@
 # not outsourced to not overwrite/wipe the registered portions of this namespace root
-aedev_tpl_project
-aedev_tpl_namespace_root
+aedev_project_tpls
+aedev_namespace_root_tpls
 # ae portions got registered within this namespace (43, inclusive namespace root, on 1-June-2025)
 ae_base
 ae_deep
@@ -19,6 +19,7 @@ ae_parse_date
 ae_literal
 ae_updater
 ae_console
+ae_shell
 ae_lockname
 ae_progress
 ae_sys_core
