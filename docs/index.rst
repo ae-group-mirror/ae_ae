@@ -1,6 +1,6 @@
 
 ..
-    THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.tpl_namespace_root V0.3.14
+    THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.19
 
 namespace portions documentation
 ################################
@@ -73,8 +73,8 @@ follow the steps underneath to add and register a new module as portion onto the
 8. run ``grm check-integrity`` to run the linting and unit tests (if they fail go one or two steps back).
 9. run ``grm prepare``, then amend the commit message within the file `.commit_msg.txt`,
    then run ``grm commit`` and ``grm push`` to commit and upload your new portion to your personal
-   remote/server repository fork, and finally run ``grm request`` to request the merge/pull into
-   the forked/upstream repository in the users group `ae-group` (at https://gitlab.com/ae-group).
+   forked repository onto the origin remote server, and finally run ``grm request`` to request the merge/pull into
+   the fork/upstream repository of the user/group `ae-group` (at https://gitlab.com/ae-group).
 
 the registration of a new portion to the ae namespace has to be done by a namespace maintainer.
 
@@ -119,6 +119,7 @@ portion.
     ae.literal
     ae.updater
     ae.console
+    ae.shell
     ae.lockname
     ae.progress
     ae.sys_core
@@ -132,17 +133,17 @@ portion.
     ae.sideloading_server
     ae.gui
     ae.gui.utils
-    ae.gui.app
     ae.gui.tours
+    ae.gui.app
     ae.kivy_glsl
     ae.kivy_dyn_chi
     ae.kivy_relief_canvas
     ae.kivy
-    ae.kivy.i18n
     ae.kivy.widgets
+    ae.kivy.tours
     ae.kivy.apps
     ae.kivy.behaviors
-    ae.kivy.tours
+    ae.kivy.i18n
     ae.kivy_auto_width
     ae.kivy_file_chooser
     ae.kivy_iterable_displayer
