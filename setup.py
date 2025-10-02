@@ -1,4 +1,4 @@
-# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.56
+# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.57
 """ setup of ae namespace-root: bundling and maintaining templates and documentation of the portions of this namespace.. """
 # noinspection PyUnresolvedReferences
 import sys
@@ -17,17 +17,17 @@ setup_kwargs = {
     'extras_require': {       'dev': [       'aedev_project_tpls', 'aedev_namespace_root_tpls', 'ae_base', 'ae_deep', 'ae_django_utils',
                        'ae_notify', 'ae_valid', 'ae_files', 'ae_paths', 'ae_cloud_storage', 'ae_oaio_model',
                        'ae_oaio_client', 'ae_core', 'ae_dynamicod', 'ae_i18n', 'ae_parse_date', 'ae_literal',
-                       'ae_updater', 'ae_console', 'ae_shell', 'ae_lockname', 'ae_progress', 'ae_sys_core',
-                       'ae_sys_data', 'ae_sys_core_sh', 'ae_sys_data_sh', 'ae_db_core', 'ae_db_ora', 'ae_db_pg',
-                       'ae_transfer_service', 'ae_sideloading_server', 'ae_gui', 'ae_kivy_glsl', 'ae_kivy_dyn_chi',
-                       'ae_kivy_relief_canvas', 'ae_kivy', 'ae_kivy_auto_width', 'ae_kivy_file_chooser',
-                       'ae_kivy_iterable_displayer', 'ae_kivy_qr_displayer', 'ae_kivy_sideloading',
-                       'ae_kivy_user_prefs', 'ae_lisz_app_data', 'ae_enaml_app', 'ae_ae', 'sphinx', 'sphinx-rtd-theme',
-                       'sphinx_autodoc_typehints', 'sphinx_paramlinks', 'ae_dev_ops', 'anybadge', 'coverage-badge',
-                       'aedev_git_repo_manager', 'flake8', 'mypy', 'pylint', 'pytest', 'pytest-cov', 'pytest-django',
-                       'typing', 'types-setuptools'],
+                       'ae_updater', 'ae_console', 'ae_shell', 'ae_templates', 'ae_dev_ops', 'ae_pythonanywhere',
+                       'ae_lockname', 'ae_progress', 'ae_sys_core', 'ae_sys_data', 'ae_sys_core_sh', 'ae_sys_data_sh',
+                       'ae_db_core', 'ae_db_ora', 'ae_db_pg', 'ae_transfer_service', 'ae_sideloading_server', 'ae_gui',
+                       'ae_kivy_glsl', 'ae_kivy_dyn_chi', 'ae_kivy_relief_canvas', 'ae_kivy', 'ae_kivy_auto_width',
+                       'ae_kivy_file_chooser', 'ae_kivy_iterable_displayer', 'ae_kivy_qr_displayer',
+                       'ae_kivy_sideloading', 'ae_kivy_user_prefs', 'ae_lisz_app_data', 'ae_enaml_app', 'ae_ae',
+                       'sphinx', 'sphinx-rtd-theme', 'sphinx_autodoc_typehints', 'sphinx_paramlinks', 'ae_dev_ops',
+                       'anybadge', 'coverage-badge', 'aedev_project_manager', 'flake8', 'mypy', 'pylint', 'pytest',
+                       'pytest-cov', 'pytest-django', 'typing', 'types-setuptools'],
         'docs': ['sphinx', 'sphinx-rtd-theme', 'sphinx_autodoc_typehints', 'sphinx_paramlinks', 'ae_dev_ops'],
-        'tests': [       'anybadge', 'coverage-badge', 'aedev_git_repo_manager', 'flake8', 'mypy', 'pylint', 'pytest',
+        'tests': [       'anybadge', 'coverage-badge', 'aedev_project_manager', 'flake8', 'mypy', 'pylint', 'pytest',
                          'pytest-cov', 'pytest-django', 'typing', 'types-setuptools']},
     'install_requires': [],
     'keywords': ['configuration', 'development', 'environment', 'productivity'],
@@ -76,7 +76,7 @@ setup_kwargs = {
  '\n'
  '## namespace portions\n'
  '\n'
- 'the following 42 portions are currently included in this namespace:\n'
+ 'the following 45 portions are currently included in this namespace:\n'
  '\n'
  '* [ae_base](https://pypi.org/project/ae_base "ae namespace portion ae_base")\n'
  '* [ae_deep](https://pypi.org/project/ae_deep "ae namespace portion ae_deep")\n'
@@ -96,6 +96,9 @@ setup_kwargs = {
  '* [ae_updater](https://pypi.org/project/ae_updater "ae namespace portion ae_updater")\n'
  '* [ae_console](https://pypi.org/project/ae_console "ae namespace portion ae_console")\n'
  '* [ae_shell](https://pypi.org/project/ae_shell "ae namespace portion ae_shell")\n'
+ '* [ae_templates](https://pypi.org/project/ae_templates "ae namespace portion ae_templates")\n'
+ '* [ae_dev_ops](https://pypi.org/project/ae_dev_ops "ae namespace portion ae_dev_ops")\n'
+ '* [ae_pythonanywhere](https://pypi.org/project/ae_pythonanywhere "ae namespace portion ae_pythonanywhere")\n'
  '* [ae_lockname](https://pypi.org/project/ae_lockname "ae namespace portion ae_lockname")\n'
  '* [ae_progress](https://pypi.org/project/ae_progress "ae namespace portion ae_progress")\n'
  '* [ae_sys_core](https://pypi.org/project/ae_sys_core "ae namespace portion ae_sys_core")\n'
@@ -133,7 +136,7 @@ setup_kwargs = {
         'Source': 'https://ae.readthedocs.io/en/latest/_modules/ae/ae.html'},
     'python_requires': '>=3.9',
     'url': 'https://gitlab.com/ae-group/ae_ae',
-    'version': '0.3.97',
+    'version': '0.3.98',
     'zip_safe': False,
 }
 
