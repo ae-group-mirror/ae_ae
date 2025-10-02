@@ -120,6 +120,9 @@ portion.
     ae.updater
     ae.console
     ae.shell
+    ae.templates
+    ae.dev_ops
+    ae.pythonanywhere
     ae.lockname
     ae.progress
     ae.sys_core
