@@ -1,7 +1,7 @@
 features and use-cases
 **********************
 
-the portions of this namespace are simplifying your Python application, libraries and services in the areas/domains::
+the portions of this namespace are simplifying your Python application, libraries and services in the areas/domains:
 
     * cloud storage
     * console app configuration and management
