@@ -1,4 +1,4 @@
-# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.57
+# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.58
 """ setup of ae namespace-root: bundling and maintaining templates and documentation of the portions of this namespace.. """
 # noinspection PyUnresolvedReferences
 import sys
@@ -32,7 +32,7 @@ setup_kwargs = {
     'install_requires': [],
     'keywords': ['configuration', 'development', 'environment', 'productivity'],
     'license': 'GPL-3.0-or-later',
-    'long_description': ('<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.19 -->\n'
+    'long_description': ('<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.20 -->\n'
  '# __ae__ namespace-root project\n'
  '\n'
  'ae namespace-root: bundling and maintaining templates and documentation of the portions of this namespace.\n'
@@ -136,7 +136,7 @@ setup_kwargs = {
         'Source': 'https://ae.readthedocs.io/en/latest/_modules/ae/ae.html'},
     'python_requires': '>=3.9',
     'url': 'https://gitlab.com/ae-group/ae_ae',
-    'version': '0.3.98',
+    'version': '0.3.99',
     'zip_safe': False,
 }
 
