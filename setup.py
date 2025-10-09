@@ -32,7 +32,7 @@ setup_kwargs = {
     'install_requires': [],
     'keywords': ['configuration', 'development', 'environment', 'productivity'],
     'license': 'GPL-3.0-or-later',
-    'long_description': ('<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.21 -->\n'
+    'long_description': ('<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.22 -->\n'
  '# __ae__ namespace-root project\n'
  '\n'
  'ae namespace-root: bundling and maintaining templates and documentation of the portions of this namespace.\n'
@@ -48,7 +48,7 @@ setup_kwargs = {
  '* merge docstrings of all portions into a single combined and cross-linked documentation.\n'
  '* compile and publish documentation via Sphinx onto [ReadTheDocs](https://ae.readthedocs.io "ae on RTD").\n'
  '* bulk refactor multiple portions of this namespace simultaneously using the\n'
- '  [git repository manager tool (__grm__)](https://gitlab.com/aedev-group/aedev_git_repo_manager).\n'
+ '  [git repository manager tool (__pjm__)](https://gitlab.com/aedev-group/aedev_project_manager).\n'
  '\n'
  'to enable the update and deployment of outsourced files generated from the templates provided by\n'
  'this root package, add this root package to the development requirements file (dev_requirements.txt)\n'
@@ -58,14 +58,14 @@ setup_kwargs = {
  'and because this namespace-root package is only needed for development tasks, it will never need to\n'
  'be added to the installation requirements file (requirements.txt) of a project.\n'
  '\n'
- 'please check the [git repository manager manual](\n'
- 'https://aedev.readthedocs.io/en/latest/man/git_repo_manager.html "git_repo_manager manual")\n'
- 'for more detailed information on the provided actions of the __grm__ tool.\n'
+ 'please check the [project manager manual](\n'
+ 'https://aedev.readthedocs.io/en/latest/man/project_manager.html "project_manager manual")\n'
+ 'for more detailed information on the provided actions of the __pjm__ tool.\n'
  '\n'
  '\n'
  '## installation\n'
  '\n'
- 'no installation is needed to use this project for your portion projects, because the __grm__ tool is\n'
+ 'no installation is needed to use this project for your portion projects, because the __pjm__ tool is\n'
  'automatically fetching this and the other template projects from https://gitlab.com/ae-group (and\n'
  'in the specified version).\n'
  '\n'
@@ -136,7 +136,7 @@ setup_kwargs = {
         'Source': 'https://ae.readthedocs.io/en/latest/_modules/ae/ae.html'},
     'python_requires': '>=3.9',
     'url': 'https://gitlab.com/ae-group/ae_ae',
-    'version': '0.3.100',
+    'version': '0.3.101',
     'zip_safe': False,
 }
 
