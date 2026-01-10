@@ -55,7 +55,7 @@ following command in the root folder of this repository
 ({project_name}):
 
 ```shell script
-pip install -e .[dev]
+pip install --editable .[dev]
 ```
 
 the last command will install this {project_type} portion, along with the tools you need
