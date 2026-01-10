@@ -42,7 +42,7 @@ to contribute to this root package. in this case please follow the instructions 
 
 ## namespace portions
 
-the following 45 portions are currently included in this namespace:
+the following 44 portions are currently included in this namespace:
 
 * [ae_base](https://pypi.org/project/ae_base "ae namespace portion ae_base")
 * [ae_deep](https://pypi.org/project/ae_deep "ae namespace portion ae_deep")
@@ -62,8 +62,7 @@ the following 45 portions are currently included in this namespace:
 * [ae_updater](https://pypi.org/project/ae_updater "ae namespace portion ae_updater")
 * [ae_console](https://pypi.org/project/ae_console "ae namespace portion ae_console")
 * [ae_shell](https://pypi.org/project/ae_shell "ae namespace portion ae_shell")
-* [ae_templates](https://pypi.org/project/ae_templates "ae namespace portion ae_templates")
-* [ae_dev_ops](https://pypi.org/project/ae_dev_ops "ae namespace portion ae_dev_ops")
+* [ae_managed_files](https://pypi.org/project/ae_managed_files "ae namespace portion ae_managed_files")
 * [ae_pythonanywhere](https://pypi.org/project/ae_pythonanywhere "ae namespace portion ae_pythonanywhere")
 * [ae_lockname](https://pypi.org/project/ae_lockname "ae namespace portion ae_lockname")
 * [ae_progress](https://pypi.org/project/ae_progress "ae namespace portion ae_progress")
