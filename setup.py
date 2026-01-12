@@ -136,7 +136,7 @@ setup_kwargs = {
     },
     'python_requires': '>=3.12',
     'url': 'https://gitlab.com/ae-group/ae_ae',
-    'version': '0.3.102',
+    'version': '0.3.103',
     'zip_safe': False,
 }
 
