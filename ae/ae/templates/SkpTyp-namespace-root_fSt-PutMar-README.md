@@ -1,4 +1,4 @@
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.22 -->
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.31 -->
 # {portion_name} {project_version}
 
 [![GitLab develop](https://img.shields.io/gitlab/pipeline/{repo_group}/{project_name}/develop?logo=python)](
@@ -33,12 +33,12 @@
 [![PyPIDownloads](https://img.shields.io/pypi/dm/{project_name})](
     {pypi_url}/#files)
 
+{TEMPLATE_PLACEHOLDER_ID_PREFIX}{TEMPLATE_INCLUDE_FILE_PLACEHOLDER_ID}{TEMPLATE_PLACEHOLDER_ID_SUFFIX}
+    README_intro.md
+{TEMPLATE_PLACEHOLDER_ARGS_SUFFIX}
 
 ## installation
 
-{TEMPLATE_PLACEHOLDER_ID_PREFIX}{TEMPLATE_INCLUDE_FILE_PLACEHOLDER_ID}{TEMPLATE_PLACEHOLDER_ID_SUFFIX}
-    de_icl_README_pre_install.md
-{TEMPLATE_PLACEHOLDER_ARGS_SUFFIX}
 execute the following command to install the
 {import_name} {project_type}
 in the currently active virtual environment:
@@ -58,10 +58,14 @@ following command in the root folder of this repository
 pip install --editable .[dev]
 ```
 
-the last command will install this {project_type} portion, along with the tools you need
-to develop and run tests or to extend the portion documentation. to contribute only to the unit tests or to the
-documentation of this portion, replace the setup extras key `dev` in the above command with `tests` or `docs`
-respectively.
+this command installs this {project_type} portion project
+along with the necessary tools to modify the source code,
+run unit tests, and build documentation. to install only
+the dependencies required for a specific task,  replace
+`dev` with one of the following:
+
+    * `tests`: for contributing to the unit test suite
+    * `docs`: for maintaining and building documentation
 
 more detailed explanations on how to contribute to this project
 [are available here](
@@ -70,7 +74,11 @@ more detailed explanations on how to contribute to this project
 
 ## namespace portion documentation
 
-information on the features and usage of this portion are available at
+the documentation of the source code of this portion is available at
 [ReadTheDocs](
 {docs_url}
 "{project_name} documentation").
+
+{TEMPLATE_PLACEHOLDER_ID_PREFIX}{TEMPLATE_INCLUDE_FILE_PLACEHOLDER_ID}{TEMPLATE_PLACEHOLDER_ID_SUFFIX}
+    README_outro.md
+{TEMPLATE_PLACEHOLDER_ARGS_SUFFIX}

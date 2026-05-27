@@ -3,6 +3,8 @@ aedev_project_tpls
 aedev_namespace_root_tpls
 # ae portions got registered within the ae namespace: 45 (2-Oct-2025)
 ae_base
+ae_app_log
+ae_system
 ae_deep
 ae_django_utils
 ae_notify
@@ -12,12 +14,12 @@ ae_paths
 ae_cloud_storage
 ae_oaio_model
 ae_oaio_client
+ae_updater
 ae_core
 ae_dynamicod
 ae_i18n
 ae_parse_date
 ae_literal
-ae_updater
 ae_console
 ae_shell
 ae_managed_files
