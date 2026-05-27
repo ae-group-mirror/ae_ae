@@ -1,28 +1,29 @@
-<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.22 -->
+<!-- THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.31 -->
 # __ae__ namespace-root project
 
 ae namespace-root: bundling and maintaining templates and documentation of the portions of this namespace.
 
 
+
 ## ae namespace root package use-cases
 
 this package is the root project of the ae namespace and their portions (the modules
-and sub-packages of the namespace ae). it provides helpers and templates in order to
-bundle and ease the maintenance, for example to:
+and packages belonging to the namespace ae). it provides helpers and templates
+in order to bundle and ease the maintenance, for example to:
 
-* update and deploy common outsourced files, optionally generated from templates.
+* update and deploy managed files created and renewed from template files.
 * merge docstrings of all portions into a single combined and cross-linked documentation.
 * compile and publish documentation via Sphinx onto [ReadTheDocs](https://ae.readthedocs.io "ae on RTD").
-* bulk refactor multiple portions of this namespace simultaneously using the
+* bulk manage/update/refactor multiple portion projects of this namespace simultaneously using the
   [git repository manager tool (__pjm__)](https://gitlab.com/aedev-group/aedev_project_manager).
 
-to enable the update and deployment of outsourced files generated from the templates provided by
+to enable the update and deployment of managed files generated from the templates provided by
 this root package, add this root package to the development requirements file (dev_requirements.txt)
 of each portion project of this namespace. in this entry you can optionally specify the version of
 this project.
 
 and because this namespace-root package is only needed for development tasks, it will never need to
-be added to the installation requirements file (requirements.txt) of a project.
+be added to the installation requirements file (requirements.txt) of a namespace portion project.
 
 please check the [project manager manual](
 https://aedev.readthedocs.io/en/latest/man/project_manager.html "project_manager manual")
@@ -40,26 +41,29 @@ to contribute to this root package. in this case please follow the instructions 
 :ref:`contributing` document.
 
 
+
 ## namespace portions
 
-the following 44 portions are currently included in this namespace:
+the following 46 portions are currently included in this namespace:
 
 * [ae_base](https://pypi.org/project/ae_base "ae namespace portion ae_base")
+* [ae_app_log](https://pypi.org/project/ae_app_log "ae namespace portion ae_app_log")
+* [ae_system](https://pypi.org/project/ae_system "ae namespace portion ae_system")
 * [ae_deep](https://pypi.org/project/ae_deep "ae namespace portion ae_deep")
 * [ae_django_utils](https://pypi.org/project/ae_django_utils "ae namespace portion ae_django_utils")
 * [ae_notify](https://pypi.org/project/ae_notify "ae namespace portion ae_notify")
-* [ae_valid](https://pypi.org/project/ae_valid "ae namespace portion ae_valid")
+* [ae-valid](https://pypi.org/project/ae-valid "ae namespace portion ae-valid")
 * [ae_files](https://pypi.org/project/ae_files "ae namespace portion ae_files")
 * [ae_paths](https://pypi.org/project/ae_paths "ae namespace portion ae_paths")
 * [ae_cloud_storage](https://pypi.org/project/ae_cloud_storage "ae namespace portion ae_cloud_storage")
 * [ae_oaio_model](https://pypi.org/project/ae_oaio_model "ae namespace portion ae_oaio_model")
 * [ae_oaio_client](https://pypi.org/project/ae_oaio_client "ae namespace portion ae_oaio_client")
+* [ae_updater](https://pypi.org/project/ae_updater "ae namespace portion ae_updater")
 * [ae_core](https://pypi.org/project/ae_core "ae namespace portion ae_core")
 * [ae_dynamicod](https://pypi.org/project/ae_dynamicod "ae namespace portion ae_dynamicod")
 * [ae_i18n](https://pypi.org/project/ae_i18n "ae namespace portion ae_i18n")
-* [ae_parse_date](https://pypi.org/project/ae_parse_date "ae namespace portion ae_parse_date")
+* [ae-parse-date](https://pypi.org/project/ae-parse-date "ae namespace portion ae-parse-date")
 * [ae_literal](https://pypi.org/project/ae_literal "ae namespace portion ae_literal")
-* [ae_updater](https://pypi.org/project/ae_updater "ae namespace portion ae_updater")
 * [ae_console](https://pypi.org/project/ae_console "ae namespace portion ae_console")
 * [ae_shell](https://pypi.org/project/ae_shell "ae namespace portion ae_shell")
 * [ae_managed_files](https://pypi.org/project/ae_managed_files "ae namespace portion ae_managed_files")
@@ -72,11 +76,11 @@ the following 44 portions are currently included in this namespace:
 * [ae_sys_data_sh](https://pypi.org/project/ae_sys_data_sh "ae namespace portion ae_sys_data_sh")
 * [ae_db_core](https://pypi.org/project/ae_db_core "ae namespace portion ae_db_core")
 * [ae_db_ora](https://pypi.org/project/ae_db_ora "ae namespace portion ae_db_ora")
-* [ae_db_pg](https://pypi.org/project/ae_db_pg "ae namespace portion ae_db_pg")
+* [ae-db-pg](https://pypi.org/project/ae-db-pg "ae namespace portion ae-db-pg")
 * [ae_transfer_service](https://pypi.org/project/ae_transfer_service "ae namespace portion ae_transfer_service")
 * [ae_sideloading_server](https://pypi.org/project/ae_sideloading_server "ae namespace portion ae_sideloading_server")
 * [ae_gui](https://pypi.org/project/ae_gui "ae namespace portion ae_gui")
-* [ae_kivy_glsl](https://pypi.org/project/ae_kivy_glsl "ae namespace portion ae_kivy_glsl")
+* [ae-kivy-glsl](https://pypi.org/project/ae-kivy-glsl "ae namespace portion ae-kivy-glsl")
 * [ae_kivy_dyn_chi](https://pypi.org/project/ae_kivy_dyn_chi "ae namespace portion ae_kivy_dyn_chi")
 * [ae_kivy_relief_canvas](https://pypi.org/project/ae_kivy_relief_canvas "ae namespace portion ae_kivy_relief_canvas")
 * [ae_kivy](https://pypi.org/project/ae_kivy "ae namespace portion ae_kivy")
