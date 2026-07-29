@@ -1,4 +1,4 @@
-# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.88
+# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.90
 """ setup of ae namespace-root: bundling and maintaining templates and documentation of the portions of this namespace.. """
 import pathlib
 import sys
@@ -24,7 +24,7 @@ setup_kwargs: dict[str, Any] = {
     'description': 'ae namespace-root: bundling and maintaining templates and documentation of the portions of this namespace.',
     'extras_require': {
         'dev': [
-            'aedev_project_tpls==0.3.88',
+            'aedev_project_tpls==0.3.90',
             'aedev_namespace_root_tpls==0.3.31',
             'ae_base==0.3.89',
             'ae_app_log==0.3.3',
@@ -142,7 +142,7 @@ setup_kwargs: dict[str, Any] = {
             'PyQt5_sip==12.18.0',
             'pytest==9.1.1',
             'pytest-cov==7.1.0',
-            'python-gitlab==8.4.0',
+            'python-gitlab==8.5.0',
             'qrcode==8.2',
             'QtPy==2.4.3',
             'requests==2.34.2',
@@ -163,6 +163,7 @@ setup_kwargs: dict[str, Any] = {
             'sphinx-rtd-theme',
             'sphinx_autodoc_typehints==3.10.3',
             'sphinx_paramlinks',
+            'aedev_base',
             'aedev_project_vars',
             'anybadge',
             'flake8',
@@ -178,6 +179,7 @@ setup_kwargs: dict[str, Any] = {
             'sphinx-rtd-theme',
             'sphinx_autodoc_typehints==3.10.3',
             'sphinx_paramlinks',
+            'aedev_base',
             'aedev_project_vars',
         ],
         'tests': [
@@ -219,7 +221,7 @@ setup_kwargs: dict[str, Any] = {
     },
     'python_requires': '>=3.12',
     'url': 'https://gitlab.com/ae-group/ae_ae',
-    'version': '0.3.106',
+    'version': '0.3.107',
     'zip_safe': False,
 }
 

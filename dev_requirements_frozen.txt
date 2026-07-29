@@ -1,5 +1,5 @@
 # not managed to not overwrite/wipe the registered portions of this namespace root
-aedev_project_tpls==0.3.88
+aedev_project_tpls==0.3.90
 aedev_namespace_root_tpls==0.3.31
 # ae portions got registered within the ae namespace: 45 (2-Oct-2025)
 ae_base==0.3.89
@@ -119,7 +119,7 @@ PyQt5-Qt5==5.15.19
 PyQt5_sip==12.18.0
 pytest==9.1.1
 pytest-cov==7.1.0
-python-gitlab==8.4.0
+python-gitlab==8.5.0
 qrcode==8.2
 QtPy==2.4.3
 requests==2.34.2
