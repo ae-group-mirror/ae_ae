@@ -134,7 +134,6 @@ of each portion.
     ae.core
     ae.dynamicod
     ae.i18n
-    ae.parse_date
     ae.literal
     ae.console
     ae.shell
@@ -152,18 +151,18 @@ of each portion.
     ae.transfer_service
     ae.sideloading_server
     ae.gui
-    ae.gui.utils
-    ae.gui.tours
     ae.gui.app
+    ae.gui.tours
+    ae.gui.utils
     ae.kivy_glsl
     ae.kivy_dyn_chi
     ae.kivy_relief_canvas
     ae.kivy
-    ae.kivy.widgets
-    ae.kivy.tours
     ae.kivy.apps
     ae.kivy.behaviors
     ae.kivy.i18n
+    ae.kivy.tours
+    ae.kivy.widgets
     ae.kivy_auto_width
     ae.kivy_file_chooser
     ae.kivy_iterable_displayer

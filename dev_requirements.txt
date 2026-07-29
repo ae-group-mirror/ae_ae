@@ -18,7 +18,6 @@ ae_updater
 ae_core
 ae_dynamicod
 ae_i18n
-ae_parse_date
 ae_literal
 ae_console
 ae_shell

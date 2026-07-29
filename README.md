@@ -44,7 +44,7 @@ to contribute to this root package. in this case please follow the instructions 
 
 ## namespace portions
 
-the following 46 portions are currently included in this namespace:
+the following 45 portions are currently included in this namespace:
 
 * [ae_base](https://pypi.org/project/ae_base "ae namespace portion ae_base")
 * [ae_app_log](https://pypi.org/project/ae_app_log "ae namespace portion ae_app_log")
@@ -52,7 +52,7 @@ the following 46 portions are currently included in this namespace:
 * [ae_deep](https://pypi.org/project/ae_deep "ae namespace portion ae_deep")
 * [ae_django_utils](https://pypi.org/project/ae_django_utils "ae namespace portion ae_django_utils")
 * [ae_notify](https://pypi.org/project/ae_notify "ae namespace portion ae_notify")
-* [ae-valid](https://pypi.org/project/ae-valid "ae namespace portion ae-valid")
+* [ae_valid](https://pypi.org/project/ae_valid "ae namespace portion ae_valid")
 * [ae_files](https://pypi.org/project/ae_files "ae namespace portion ae_files")
 * [ae_paths](https://pypi.org/project/ae_paths "ae namespace portion ae_paths")
 * [ae_cloud_storage](https://pypi.org/project/ae_cloud_storage "ae namespace portion ae_cloud_storage")
@@ -62,7 +62,6 @@ the following 46 portions are currently included in this namespace:
 * [ae_core](https://pypi.org/project/ae_core "ae namespace portion ae_core")
 * [ae_dynamicod](https://pypi.org/project/ae_dynamicod "ae namespace portion ae_dynamicod")
 * [ae_i18n](https://pypi.org/project/ae_i18n "ae namespace portion ae_i18n")
-* [ae-parse-date](https://pypi.org/project/ae-parse-date "ae namespace portion ae-parse-date")
 * [ae_literal](https://pypi.org/project/ae_literal "ae namespace portion ae_literal")
 * [ae_console](https://pypi.org/project/ae_console "ae namespace portion ae_console")
 * [ae_shell](https://pypi.org/project/ae_shell "ae namespace portion ae_shell")
@@ -76,11 +75,11 @@ the following 46 portions are currently included in this namespace:
 * [ae_sys_data_sh](https://pypi.org/project/ae_sys_data_sh "ae namespace portion ae_sys_data_sh")
 * [ae_db_core](https://pypi.org/project/ae_db_core "ae namespace portion ae_db_core")
 * [ae_db_ora](https://pypi.org/project/ae_db_ora "ae namespace portion ae_db_ora")
-* [ae-db-pg](https://pypi.org/project/ae-db-pg "ae namespace portion ae-db-pg")
+* [ae_db_pg](https://pypi.org/project/ae_db_pg "ae namespace portion ae_db_pg")
 * [ae_transfer_service](https://pypi.org/project/ae_transfer_service "ae namespace portion ae_transfer_service")
 * [ae_sideloading_server](https://pypi.org/project/ae_sideloading_server "ae namespace portion ae_sideloading_server")
 * [ae_gui](https://pypi.org/project/ae_gui "ae namespace portion ae_gui")
-* [ae-kivy-glsl](https://pypi.org/project/ae-kivy-glsl "ae namespace portion ae-kivy-glsl")
+* [ae_kivy_glsl](https://pypi.org/project/ae_kivy_glsl "ae namespace portion ae_kivy_glsl")
 * [ae_kivy_dyn_chi](https://pypi.org/project/ae_kivy_dyn_chi "ae namespace portion ae_kivy_dyn_chi")
 * [ae_kivy_relief_canvas](https://pypi.org/project/ae_kivy_relief_canvas "ae namespace portion ae_kivy_relief_canvas")
 * [ae_kivy](https://pypi.org/project/ae_kivy "ae namespace portion ae_kivy")
