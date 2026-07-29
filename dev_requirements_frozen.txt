@@ -1,6 +1,6 @@
 # not managed to not overwrite/wipe the registered portions of this namespace root
 aedev_project_tpls==0.3.90
-aedev_namespace_root_tpls==0.3.31
+aedev_namespace_root_tpls==0.3.32
 # ae portions got registered within the ae namespace: 45 (2-Oct-2025)
 ae_base==0.3.89
 ae_app_log==0.3.3

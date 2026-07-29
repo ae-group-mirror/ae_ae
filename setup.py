@@ -25,7 +25,7 @@ setup_kwargs: dict[str, Any] = {
     'extras_require': {
         'dev': [
             'aedev_project_tpls==0.3.90',
-            'aedev_namespace_root_tpls==0.3.31',
+            'aedev_namespace_root_tpls==0.3.32',
             'ae_base==0.3.89',
             'ae_app_log==0.3.3',
             'ae_system==0.3.9',
@@ -221,7 +221,7 @@ setup_kwargs: dict[str, Any] = {
     },
     'python_requires': '>=3.12',
     'url': 'https://gitlab.com/ae-group/ae_ae',
-    'version': '0.3.107',
+    'version': '0.3.108',
     'zip_safe': False,
 }
 
