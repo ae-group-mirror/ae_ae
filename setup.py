@@ -161,7 +161,7 @@ setup_kwargs: dict[str, Any] = {
             'userpath==1.9.2',
             'sphinx',
             'sphinx-rtd-theme',
-            'sphinx_autodoc_typehints',
+            'sphinx_autodoc_typehints==3.10.3',
             'sphinx_paramlinks',
             'aedev_project_vars',
             'anybadge',
@@ -176,7 +176,7 @@ setup_kwargs: dict[str, Any] = {
         'docs': [
             'sphinx',
             'sphinx-rtd-theme',
-            'sphinx_autodoc_typehints',
+            'sphinx_autodoc_typehints==3.10.3',
             'sphinx_paramlinks',
             'aedev_project_vars',
         ],
@@ -219,7 +219,7 @@ setup_kwargs: dict[str, Any] = {
     },
     'python_requires': '>=3.12',
     'url': 'https://gitlab.com/ae-group/ae_ae',
-    'version': '0.3.105',
+    'version': '0.3.106',
     'zip_safe': False,
 }
 

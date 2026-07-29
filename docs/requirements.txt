@@ -5,7 +5,7 @@ sphinx
 # using package name sphinx_rtd_theme with underscores raises Sphinx Extension error:
 # .. Could not import extension sphinx_rtd_theme==1.0.0 (exception: No module named 'sphinx_rtd_theme==1')
 sphinx-rtd-theme
-sphinx_autodoc_typehints
+sphinx_autodoc_typehints==3.10.3
 sphinx_paramlinks
 -r ../dev_requirements.txt
 # docs/conf.py is importing aedev.project_vars
