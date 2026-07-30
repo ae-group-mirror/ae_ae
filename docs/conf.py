@@ -171,3 +171,15 @@ master_doc = 'index'    # pylint: disable=invalid-name # Sphinx default is 'inde
 # workaround Kivy bug until fixing PR #7435 get released (with Kivy 2.1.0)
 os.environ['KIVY_DOC'] = '1'
 os.environ['KIVY_NO_ARGS'] = '1'
+
+
+def autodoc_skip_member(app, what, name, obj, skip, options):
+    """ try to remove get_txt from ae_ae docs to fix Sphinx/autodocs crash on RTD """
+    if name in ("get_txt", "get_txt_"):
+        return True  # nie dokumentieren – Observable-Subklasse crasht sphinx_autodoc_typehints
+    return skip
+
+
+def setup(app):
+    """ try to remove get_txt from ae_ae docs to fix Sphinx/autodocs crash on RTD """
+    app.connect("autodoc-skip-member", autodoc_skip_member)
