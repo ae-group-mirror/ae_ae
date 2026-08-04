@@ -1,10 +1,10 @@
 # not managed to not overwrite/wipe the registered portions of this namespace root
-aedev_project_tpls==0.3.90
-aedev_namespace_root_tpls==0.3.32
+aedev_project_tpls==0.3.95
+aedev_namespace_root_tpls==0.3.33
 # ae portions got registered within the ae namespace: 45 (2-Oct-2025)
-ae_base==0.3.89
+ae_base==0.3.91
 ae_app_log==0.3.3
-ae_system==0.3.9
+ae_system==0.3.12
 ae_deep==0.3.14
 ae_django_utils==0.3.3
 ae_notify==0.3.8
@@ -22,11 +22,11 @@ ae_literal==0.3.36
 ae_console==0.3.97
 ae_shell==0.3.15
 ae_managed_files==0.3.7
-ae_pythonanywhere==0.3.8
+ae_pythonanywhere==0.3.9
 ae_lockname==0.3.11
 ae_progress==0.3.13
 ae_sys_core==0.3.27
-ae_sys_data==0.3.13
+ae_sys_data==0.3.14
 ae_sys_core_sh==0.3.10
 ae_sys_data_sh==0.3.11
 ae_db_core==0.3.17
@@ -34,11 +34,11 @@ ae_db_ora==0.3.10
 ae_db_pg==0.3.8
 ae_transfer_service==0.3.19
 ae_sideloading_server==0.3.20
-ae_gui==0.3.119
+ae_gui==0.3.120
 ae_kivy_glsl==0.3.18
 ae_kivy_dyn_chi==0.3.14
 ae_kivy_relief_canvas==0.3.15
-ae_kivy==0.3.130
+ae_kivy==0.3.131
 ae_kivy_auto_width==0.3.27
 ae_kivy_file_chooser==0.3.14
 ae_kivy_iterable_displayer==0.3.16
@@ -49,7 +49,7 @@ ae_lisz_app_data==0.3.63
 ae_enaml_app==0.3.31
 ## The following requirements were added by pip freeze:
 aedev_base==0.3.9
-aedev_commands==0.3.15
+aedev_commands==0.3.16
 aedev_project_manager==0.3.32  # -e git+https://gitlab.com/aedev-group/aedev_project_manager.git@e9fba3bae079db6ec37649235a93b0c1a3793799#egg=aedev_project_manager
 aedev_project_vars==0.3.21
 alabaster==1.0.0
@@ -65,7 +65,7 @@ certifi==2026.5.20
 cffi==2.0.0
 charset-normalizer==3.4.7
 click==8.4.1
-coverage==7.15.2
+coverage==7.15.3
 cryptography==48.0.1
 dill==0.4.1
 Django==6.0.6
@@ -134,7 +134,7 @@ roman-numerals==4.1.0
 setuptools==83.0.0
 snowballstemmer==3.1.1
 Sphinx==9.1.0
-sphinx-autodoc-typehints==3.10.3
+sphinx-autodoc-typehints==3.13.0
 sphinx-paramlinks==0.6.0
 sphinx_rtd_theme==3.1.0
 sphinxcontrib-applehelp==2.0.0

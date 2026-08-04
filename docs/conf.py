@@ -1,4 +1,4 @@
-# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.90
+# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.95
 """
 configuration file for the Sphinx documentation builder
 =======================================================
@@ -81,7 +81,6 @@ extensions = [
     # 'sphinx.ext.coverage',        # not needed because all covered; test by adding to "make html" the "-b coverage"
     # .. option and then check _build/coverage/python.txt (or add it to index.rst).
     'sphinx.ext.autosectionlabel',  # create refs for all titles, subtitles
-    'sphinx_rtd_theme',
 ]
 # --- add the extensions that get installed via pip; remove Sphinx from other sphinx extensions
 extensions.extend(_.split(PROJECT_VERSION_SEP)[0] for _ in docs_requires if _.startswith("sphinx_"))
@@ -173,13 +172,31 @@ os.environ['KIVY_DOC'] = '1'
 os.environ['KIVY_NO_ARGS'] = '1'
 
 
-def autodoc_skip_member(app, what, name, obj, skip, options):
-    """ try to remove get_txt from ae_ae docs to fix Sphinx/autodocs crash on RTD """
-    if name in ("get_txt", "get_txt_"):
-        return True  # nie dokumentieren – Observable-Subklasse crasht sphinx_autodoc_typehints
-    return skip
+keep_warnings = True    # keep docs build warnings inline in the resulting doc/html/pdf
 
 
-def setup(app):
-    """ try to remove get_txt from ae_ae docs to fix Sphinx/autodocs crash on RTD """
-    app.connect("autodoc-skip-member", autodoc_skip_member)
+# debug and temporary workaround/fix of sphinx.errors.ExtensionError:
+# Handler <function process_docstring> for event 'autodoc-process-docstring' threw an exception
+# (exception: 'getset_descriptor' object is not iterable)
+
+# noinspection PyProtectedMember
+import sphinx_autodoc_typehints._resolver._type_hints as _sat_type_hints
+# noinspection PyProtectedMember
+_orig_build_localns = _sat_type_hints._build_localns
+
+
+def _debug_and_fix_build_localns(obj, localns):
+    """ overwrite _build_localns to debug and fix the docs build error (execute in docs/ via source build_docs.sh) """
+    try:
+        return _orig_build_localns(obj, localns)
+    except TypeError as exc:
+        print(f" **** TypeError {exc=} in sphinx_autodoc_typehints._resolver._type_hints._build_localns")
+        # noinspection PyUnusedImports
+        from ae.system import full_stack_trace
+        print(full_stack_trace(exc, frames_with_locals=6))
+        print(f"  *** obj: repr={repr(obj)} / type={type(obj)} / module={getattr(obj, '__module__', '?')}")
+        print(f"  *** localns: repr={repr(localns)}")
+        return localns
+
+
+_sat_type_hints._build_localns = _debug_and_fix_build_localns

@@ -1,6 +1,6 @@
 
 ..
-    THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.32
+    THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.namespace_root_tpls v0.3.33
 
 namespace portions documentation
 ################################
@@ -108,7 +108,7 @@ of each portion.
 
 
 .. hint::
-    a not on the ordering: portions with no dependencies are at the
+    a note on the ordering: portions with no dependencies are at the
     begin of the following list. the portions that are depending on
     other portions of the **ae** namespace
     are listed more to the end.
@@ -117,7 +117,6 @@ of each portion.
 .. autosummary::
     :toctree: _autosummary
     :nosignatures:
-    :exclude-members: get_txt, get_txt_
 
     ae.base
     ae.app_log
@@ -161,9 +160,9 @@ of each portion.
     ae.kivy
     ae.kivy.apps
     ae.kivy.behaviors
-    ae.kivy.i18n
     ae.kivy.tours
     ae.kivy.widgets
+    ae.kivy.i18n
     ae.kivy_auto_width
     ae.kivy_file_chooser
     ae.kivy_iterable_displayer
